@@ -1,7 +1,7 @@
 # TASSP Mass Emailer
 **A Chrome extension for contacting all 150 Texas House representatives — one form at a time.**
 
-Built for TASSP (Texas Association of School Social Workers) advocates during the 89th Texas Legislature session. The extension auto-fills your contact information and personalized message on each representative's email form. You review every message and click Submit yourself — the extension never sends anything without you.
+Built for TASSP (Texas Armed Serveices Scholarship Program) application. The extension auto-fills your contact information and personalized message on each representative's email form. You review every message and click Submit yourself — the extension never sends anything without you.
 
 🌐 **[Download & Install → rairboard.github.io/tassp-emailer](https://rairboard.github.io/tassp-emailer)**
 
